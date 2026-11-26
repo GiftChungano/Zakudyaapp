@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "228212206954",
+    "project_id": "zakudya-app",
+    "storage_bucket": "zakudya-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:228212206954:android:539ba35ba54c52cbcf8913",
+        "android_client_info": {
+          "package_name": "com.example.zakudyaapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDqCArg_cM53Xa0-3sTldo3eHJmI-j-No8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
